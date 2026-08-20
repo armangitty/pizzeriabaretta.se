@@ -2,6 +2,10 @@
 
 Modern website for Pizzeria Baretta in Vasastan, Göteborg — rebuilt from the previous One.com template.
 
+- **Live:** [https://pizzeriabaretta.netlify.app](https://pizzeriabaretta.netlify.app)
+- **GitHub:** [https://github.com/armangitty/pizzeriabaretta.se](https://github.com/armangitty/pizzeriabaretta.se)
+- **Netlify admin:** [https://app.netlify.com/projects/pizzeriabaretta](https://app.netlify.com/projects/pizzeriabaretta)
+
 ## Pages
 
 - `index.html` — Home
@@ -19,4 +23,8 @@ Open [http://127.0.0.1:8899](http://127.0.0.1:8899).
 
 ## Hosting
 
-Plain HTML/CSS/JS — drop the folder on [Netlify Drop](https://app.netlify.com/drop) or connect the repo.
+Hosted on Netlify. To publish updates from this folder:
+
+```bash
+netlify deploy --prod --dir .
+```
