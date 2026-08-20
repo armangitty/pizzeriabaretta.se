@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meny — Pizzeria Baretta</title>
+    <meta
+      name="description"
+      content="Fullständig meny hos Pizzeria Baretta: pizzor, kebab, inbakat, rullar, tallrikar, sallader och lasagne."
+    />
+    <link rel="icon" href="assets/images/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css?v=3" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Hoppa till innehåll</a>
+
+    <div class="announce">
+      Beställ hem via
+      <a
+        href="https://qopla.com/restaurant/pizzeria-baretta/qQAdBbLkAR/order"
+        target="_blank"
+        rel="noopener"
+        >Qopla</a
+      >
+      · Pizzor med lunch-märke ingår i dagens lunch
+    </div>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Huvudmeny">
+        <a class="brand" href="index.html">
+          <img src="assets/images/logo.png" alt="" width="40" height="40" />
+          <div class="brand-text">
+            Pizzeria Baretta
+            <span>Est. 1997</span>
+          </div>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-label="Öppna meny"
+        >
+          <span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="lunch.html">Lunch</a></li>
+          <li><a href="meny.html" aria-current="page">Meny</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li>
+            <a class="nav-cta" href="tel:+46317111029">Ring oss</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <header class="page-hero menu">
+        <div class="wrap">
+          <p class="section-kicker">Hela menyn</p>
+          <h1 class="section-title">Menyn</h1>
+          <p class="section-text">
+            Tomatsås och ost ingår i alla pizzor. De flesta finns som normal
+            och familj. Pizzor märkta Lunch ingår i dagens lunch 129:-.
+          </p>
+          <div class="protein-bar" data-sizes></div>
+        </div>
+      </header>
+
+      <nav class="menu-nav" aria-label="Menykategorier">
+        <div class="menu-nav-inner" data-menu-nav></div>
+      </nav>
+
+      <div data-menu></div>
+
+      <section class="section-tight">
+        <div class="wrap reveal">
+          <p class="section-kicker">Beställ</p>
+          <h2 class="section-title">Hungrig?</h2>
+          <p class="section-text">
+            Ring oss, kom förbi på Haga kyrkogata eller beställ hem via Qopla.
+          </p>
+          <div class="hero-actions" style="margin-top: 1.5rem">
+            <a class="btn btn-primary" href="tel:+46317111029">031–711 10 29</a>
+            <a
+              class="btn btn-ghost"
+              href="https://qopla.com/restaurant/pizzeria-baretta/qQAdBbLkAR/order"
+              target="_blank"
+              rel="noopener"
+              >Beställ på Qopla</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/logo.png" alt="" width="48" height="48" />
+          <div>
+            <strong>Pizzeria Baretta</strong>
+            <p>Haga kyrkogata 14<br />411 23 Göteborg</p>
+          </div>
+        </div>
+        <div>
+          <h3>Navigering</h3>
+          <ul>
+            <li><a href="lunch.html">Lunch</a></li>
+            <li><a href="meny.html">Meny</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Kontakt</h3>
+          <ul>
+            <li><a href="tel:+46317111029">031–711 10 29</a></li>
+            <li>
+              <a href="mailto:info@pizzeriabaretta.se">info@pizzeriabaretta.se</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="y"></span> Pizzeria Baretta</p>
+        <p>Vasastan · Göteborg</p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="assets/js/menu-data.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
